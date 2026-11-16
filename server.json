@@ -3,8 +3,12 @@
   "name": "ai.deal/deal-ai",
   "title": "Deal.ai",
   "description": "Ask Deal.ai's shopping agent, compare every US store's price, check a deal and watch prices.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://deal.ai/mcp-server",
+  "repository": {
+    "url": "https://github.com/Famous-Labs/deal-ai-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://deal.ai/icon.svg",
