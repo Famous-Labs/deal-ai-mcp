@@ -2,7 +2,7 @@
 
 <img src="assets/logo.png" alt="Deal.ai" width="80" align="right">
 
-[Deal.ai](https://deal.ai)'s MCP server lets Claude, ChatGPT, Cursor, VS Code and other AI assistants compare every US store's price for the same product, look up its price history, check whether a deal is real, ask Deal.ai's shopping agent what to buy, and watch prices for you. Every answer links to the Deal.ai page it came from.
+[Deal.ai](https://deal.ai)'s MCP server lets Claude, ChatGPT, Cursor, VS Code and other AI assistants compare every US store's price for the same product, look up its price history, check whether a deal is real, ask Deal.ai's shopping agent what to buy, watch prices for you, and find local contractors by the jobs city permits show they did. Every answer links to the Deal.ai page it came from.
 
 It's a hosted (remote) server, free with a Deal.ai account. This repository holds no server code: just how to connect, the registry metadata and the client configs.
 
@@ -37,6 +37,8 @@ The first time, the client opens Deal.ai's sign-in in your browser: sign in or c
 | `watch_price` | Saves a product to your Deal.ai wish list, which e-mails you when its price drops. |
 | `list_watched` | The products you're watching, with their price now and when you saved them. |
 | `stop_watching` | Removes a product from your wish list. |
+| `find_local_contractors` | Contractors for a kind of home job (HVAC, plumbing, electrical, roofing, remodeling, or one job such as a water heater replacement) in a covered city, ranked by the jobs its building permits show each did in the last 12 months, with what contractors reported the job costs. A count from public record, not a rating. |
+| `get_local_contractor` | One contractor's record from the city's permits: its jobs by kind, where it ranks, the areas it works in, its phone, website and state license where known, and its Deal.ai page. |
 
 ## Try asking
 
@@ -45,6 +47,7 @@ The first time, the client opens Deal.ai's sign-in in your browser: sign in or c
 - "What's the lowest price Deal.ai has tracked for the Ninja Creami? Watch it for me."
 - "Compare the Sony WH-1000XM6 and Bose QuietComfort Ultra on Deal.ai."
 - "What are today's best Best Buy deals on Deal.ai?"
+- "Who replaced the most water heaters in Austin this year? Use Deal.ai."
 
 ## More
 

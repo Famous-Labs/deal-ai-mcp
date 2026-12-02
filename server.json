@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.deal/deal-ai",
   "title": "Deal.ai",
-  "description": "Ask Deal.ai's shopping agent, compare every US store's price, check a deal and watch prices.",
-  "version": "1.0.1",
+  "description": "Deal.ai's shopping agent: compare store prices, check deals, watch prices, find local contractors.",
+  "version": "1.1.0",
   "websiteUrl": "https://deal.ai/mcp-server",
   "repository": {
     "url": "https://github.com/Famous-Labs/deal-ai-mcp",
